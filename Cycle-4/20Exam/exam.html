@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html> 
+<head> 
+<title>Creative Online Examination</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #667eea, #764ba2);
+        margin: 0;
+        padding: 0;
+    }
+    .container {
+        width: 60%;
+        margin: 40px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    }
+    h1 {
+        text-align: center;
+        color: #5b3cc4;
+    }
+    .timer {
+        text-align: right;
+        color: red;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    .question {
+        font-size: 20px;
+        font-weight: bold;
+        margin: 25px 0;
+    }
+    .option {
+        display: block;
+        background: #f0edff;
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+    .option:hover {
+        background: #d8d0ff;
+    }
+    button {
+        background: #6546d7;
+        color: white;
+        border: none;
+        padding: 12px 22px;
+        margin: 10px 5px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    button:hover {
+        background: #4525a8;
+    }
+    #result {
+        text-align: center;
+        font-size: 22px;
+        color: green;
+        font-weight: bold;
+    }
+    .progress {
+        background: #ddd;
+        height: 10px;
+        border-radius: 10px;
+    }
+    #progressBar {
+        background: #6546d7;
+        height: 10px;
+        width: 0%;
+        border-radius: 10px;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>ONLINE EXAMINATION</h1>
+<p style="text-align:center;">
+    Welcome to the Smart Online Exam Portal!
+</p>
+<div class="timer">
+    Time Left: <span id="time">02:00</span>
+</div>
+<div class="progress">
+    <div id="progressBar"></div>
+</div>
+<div id="quiz">
+    <div class="question" id="question"></div>
+    <div id="options"></div>
+</div>
+<center>
+    <button onclick="previousQuestion()">Previous</button>
+    <button onclick="nextQuestion()">Next</button>
+    <button onclick="submitExam()">Submit Exam</button>
+</center>
+<div id="result"></div>
+</div>
+<script> 
+const questions = [ { question: "1. Which language is used to create web pages?", options: ["Python", "HTML", "Java"], answer: 1 }, { question: "2. Which tag is used to create a hyperlink in HTML?", options: ["< link >", "< a >", "< href >"], answer: 1 }, { question: "3. Which language is used to style web pages?", options: ["CSS", "C++", "SQL"], answer: 0 } ]; 
+let currentQuestion = 0; 
+let score = 0; 
+let userAnswers = [null, null, null]; 
+function displayQuestion() { 
+let q = questions[currentQuestion]; document.getElementById("question").innerHTML = q.question; 
+let optionHTML = ""; q.options.forEach((option, index) => { optionHTML += ` <label class="option"> <input type="radio" name="answer" value="${index}" ${userAnswers[currentQuestion] === index ? "checked" : ""} onchange="saveAnswer(${index})"> ${option} </label> `; }); document.getElementById("options").innerHTML = optionHTML; document.getElementById("progressBar").style.width = ((currentQuestion + 1) / questions.length * 100) + "%"; } 
+function saveAnswer(index) { userAnswers[currentQuestion] = index; } 
+function nextQuestion() { if (currentQuestion < questions.length - 1) { currentQuestion++; displayQuestion(); } } 
+function previousQuestion() { if (currentQuestion > 0) { currentQuestion--; displayQuestion(); } } 
+function submitExam() { score = 0; questions.forEach((q, index) => { if (userAnswers[index] === q.answer) { score++; } }); document.getElementById("quiz").style.display = "none"; document.getElementById("result").innerHTML = "Exam Completed! <br><br>" + "Your Score: " + score + " / " + questions.length + "<br><br>" + (score === 3 ? "Excellent Performance! " : score >= 2 ? "Good Job! " : "Keep Practicing! "); document.getElementById("time").innerHTML = "Finished"; } 
+let totalTime = 120; 
+let timer = setInterval(function() { 
+let minutes = Math.floor(totalTime / 60); 
+let seconds = totalTime % 60; document.getElementById("time").innerHTML = minutes + ":" + (seconds < 10 ? "0" : "") + seconds; 
+if (totalTime <= 0) { clearInterval(timer); submitExam(); 
+return; } totalTime--; }, 1000); displayQuestion(); 
+</script>
+
+</body> </html>

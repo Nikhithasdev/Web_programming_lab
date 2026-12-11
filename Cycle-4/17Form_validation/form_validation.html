@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+<head> 
+<title>Creative Registration Form</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .container {
+        background: white;
+        padding: 30px;
+        width: 320px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    }
+    h2 {
+        text-align: center;
+        color: #764ba2;
+    }
+    input {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 2px solid #ddd;
+        border-radius: 8px;
+        box-sizing: border-box;
+        outline: none;
+    }
+    input:focus {
+        border-color: #764ba2;
+    }
+    button {
+        width: 100%;
+        padding: 12px;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    button:hover {
+        opacity: 0.85;
+    }
+
+    .error {
+        color: red;
+        font-size: 12px;
+    }
+    #success {
+        color: green;
+        text-align: center;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h2>Registration Form</h2>
+    <form id="myForm">
+        <input type="text" id="name" placeholder="Enter Your Name">
+        <div class="error" id="nameError"></div>
+        <input type="text" id="mobile" placeholder="Enter Mobile Number">
+        <div class="error" id="mobileError"></div>
+        <input type="text" id="email" placeholder="Enter Email Address">
+        <div class="error" id="emailError"></div>
+        <br>
+        <button type="submit">Submit</button>
+        <p id="success"></p>
+    </form>
+</div>
+<script>
+    document.getElementById("myForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+        let name = document.getElementById("name").value.trim();
+        let mobile = document.getElementById("mobile").value.trim();
+        let email = document.getElementById("email").value.trim();
+        document.getElementById("nameError").innerHTML = "";
+        document.getElementById("mobileError").innerHTML = "";
+        document.getElementById("emailError").innerHTML = "";
+        document.getElementById("success").innerHTML = "";
+
+        let valid = true;
+        if (name === "") {
+            document.getElementById("nameError").innerHTML =
+                "Name is required!";
+            valid = false;
+        }
+        else if (!/^[A-Za-z ]+$/.test(name)) {
+            document.getElementById("nameError").innerHTML =
+                "Enter a valid name!";
+            valid = false;
+        }
+        if (mobile === "") {
+            document.getElementById("mobileError").innerHTML =
+                "Mobile number is required!";
+            valid = false;
+        }
+        else if (!/^[6-9][0-9]{9}$/.test(mobile)) {
+            document.getElementById("mobileError").innerHTML =
+                "Enter a valid 10-digit mobile number!";
+            valid = false;
+        }
+        if (email === "") {
+            document.getElementById("emailError").innerHTML =
+                "Email is required!";
+            valid = false;
+        }
+        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            document.getElementById("emailError").innerHTML =
+                "Enter a valid email address!";
+            valid = false;
+        }
+        if (valid) {
+            document.getElementById("success").innerHTML =
+                "Registration Successful!";
+        }
+    });
+</script>
+</body> 
+</html>

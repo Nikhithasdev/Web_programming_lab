@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Mapping - House</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f8ff;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        img {
+            border: 2px solid #333;
+            max-width: 100%;
+            height: auto;
+        }
+
+        p {
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <h1>House Image Mapping</h1>
+    <p>Click different parts of the house to open separate webpages.</p>
+
+    <img src="house.jpeg"
+         alt="House image"
+         usemap="#housemap"
+         width="160"
+         height="160">
+    <map name="housemap">
+<area shape="poly"
+              coords="15,65,25,55,70,23,80,23,135,55,143,65,135,73,80,40,25,73"
+              href="roof.html"
+              alt="Roof"
+              title="Roof">
+<area shape="rect"
+              coords="83,85,112,127"
+              href="door.html"
+              alt="Door"
+              title="Door">
+<area shape="rect"
+              coords="39,72,70,102"
+              href="window.html"
+              alt="Window"
+              title="Window">
+<area shape="rect"
+              coords="28,60,132,128"
+              href="housedetails.html"
+              alt="House"
+              title="House details">
+    </map>
+</body>
+</html>
