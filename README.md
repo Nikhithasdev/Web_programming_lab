@@ -11,8 +11,8 @@ A structured collection of practical exercises covering core web technologies, f
 | [Cycle 1](Cycle-1/README.md) | HTML fundamentals, hyperlinks, images, tables, and introductory webpages | 1–4 |
 | [Cycle 2](Cycle-2/README.md) | Static webpages, iframes, forms, and internal CSS | 5–9 |
 | [Cycle 3](Cycle-3/README.md) | External CSS, tables, images, navigation, and image maps | 10–14 |
-| [Cycle 4](Cycle-4/README.md) | JavaScript events, validation, dynamic content, and calculations | 15–22 |
-| [Cycle 5](cycle-5/README.md) | PHP request handling, arrays, validation, and MySQL | 23–32 |
+| [Cycle 4](Cycle-4/README.md) | JavaScript events, validation, dynamic content, and calculations | 15–20 |
+| [Cycle 5](cycle-5/README.md) | PHP request handling, arrays, validation, and MySQL | 21–30 |
 
 ## Running the Exercises
 
