@@ -2,6 +2,10 @@
 
 Cycle 2 develops static webpages and introduces richer page composition. Exercises cover institutional and cultural content, embedded pages, structured registration forms, and internal CSS.
 
+## Aim
+
+To create richer static webpages by combining structured content, images, links, iframes, forms, and internal CSS.
+
 ## Experiments
 
 | No. | Experiment | Focus |
