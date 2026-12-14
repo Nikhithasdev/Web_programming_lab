@@ -2,6 +2,10 @@
 
 Cycle 5 introduces server-side programming with PHP and database connectivity. The exercises progress from request handling and calculations to form processing, arrays, validation, and MySQL-backed applications.
 
+## Aim
+
+To build server-side web applications with PHP by processing GET and POST requests, validating input, working with arrays, and connecting to MySQL.
+
 ## Experiments
 
 | No. | Experiment | Focus |
