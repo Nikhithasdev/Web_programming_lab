@@ -2,6 +2,10 @@
 
 Cycle 1 introduces the structure of web documents through practical exercises in HTML. The work progresses from core tags to pages that combine links, images, tables, and personal or institutional information.
 
+## Aim
+
+To build a foundation in HTML by creating webpages with essential tags, links, images, tables, and organized college or personal information.
+
 ## Experiments
 
 | No. | Experiment | Focus |
