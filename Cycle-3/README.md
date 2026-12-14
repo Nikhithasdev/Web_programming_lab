@@ -2,6 +2,10 @@
 
 Cycle 3 focuses on styling and layout with CSS. The exercises demonstrate external stylesheets, selector-based rules, table presentation, image alignment, navigation patterns, and clickable regions in an image map.
 
+## Aim
+
+To style webpages with external CSS, using selectors and layout techniques for tables, images, navigation, and image maps.
+
 ## Experiments
 
 | No. | Experiment | Focus |
