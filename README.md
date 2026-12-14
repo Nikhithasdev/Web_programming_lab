@@ -12,6 +12,14 @@ A cycle-based collection of practical exercises in front-end and server-side web
 | **4** | JavaScript events, validation, dynamic content, and calculations | 15–20 | [Cycle 4](Cycle-4/README.md) |
 | **5** | PHP request handling, arrays, form validation, and MySQL | 21–30 | [Cycle 5](cycle-5/README.md) |
 
+## Aims by Cycle
+
+- **Cycle 1 — HTML foundations:** Build webpages with essential HTML tags, links, images, tables, and organized information.
+- **Cycle 2 — Static pages and internal CSS:** Combine structured content, forms, iframes, images, and internal styling in static webpages.
+- **Cycle 3 — External CSS and layout:** Use external stylesheets and selectors to style tables, images, navigation, and page layouts.
+- **Cycle 4 — JavaScript interactivity:** Use events and DOM updates to validate input, change content, and perform browser-side calculations.
+- **Cycle 5 — PHP and databases:** Process requests and form data, validate input, work with arrays, and connect PHP applications to MySQL.
+
 ## Technologies
 
 - HTML and CSS for page structure and presentation
