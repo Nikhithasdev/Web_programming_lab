@@ -2,6 +2,10 @@
 
 Cycle 4 introduces client-side programming with JavaScript. The exercises use browser events and DOM updates to respond to user input, validate forms, display dynamic content, and perform calculations.
 
+## Aim
+
+To make webpages interactive with JavaScript events and DOM updates, including input validation, dynamic content, calendars, and calculations.
+
 ## Experiments
 
 | No. | Experiment | Focus |
